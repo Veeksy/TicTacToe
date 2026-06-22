@@ -1,4 +1,4 @@
 # TicTacToe
 
 
-Запуск простой ввести docker-compose up
+Запуск простой - ввести docker-compose up
